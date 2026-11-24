@@ -49,17 +49,22 @@
 
 - Created a VR game with grabbing and shooting mechanics, and a wild west themed environment.
 
-<a href="https://github.com/aarolehtoaho/tira-2025-aarolehtoaho">Data Structures and Algorithms (Private)</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>
+<a href="https://github.com/aarolehtoaho/tira-2025-aarolehtoaho">Data Structures and Algorithms</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>
 
 - Implemented core data structures and algorithms in Java and applied them to different tasks.
 
-<a href="https://github.com/aarolehtoaho/programming-3">Programming 3 (Private)</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>      <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="20" height="20"/>        <img src="https://cdn-icons-png.flaticon.com/512/288/288873.png" alt="http" width="20" height="20"/>
+<a href="https://github.com/aarolehtoaho/programming-3">Programming 3</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>      <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="20" height="20"/>        <img src="https://cdn-icons-png.flaticon.com/512/288/288873.png" alt="http" width="20" height="20"/>
 
 - Implemented server-side functionality, designed database, and handled concurrency.
 
-<a href="https://github.com/aarolehtoaho/cpp-programming">C++ Programming (Private)</a>      <img src="https://www.vectorlogo.zone/logos/isocpp/isocpp-icon.svg" alt="cpp" width="20" height="20"/>
+<a href="https://github.com/aarolehtoaho/cpp-programming">C++ Programming</a>      <img src="https://www.vectorlogo.zone/logos/isocpp/isocpp-icon.svg" alt="cpp" width="20" height="20"/>
 
 - Worked with existing C++ code, focusing on understanding the program, testing and debugging.
+
+<a href="https://github.com/aarolehtoaho/mycpu">16-bit Processor Core (MyCPU)</a>       <img width="20" height="20" alt="systemverilog" src="https://github.com/user-attachments/assets/b0e8abff-0267-44f5-b2d4-dbe9f24c205b" />
+
+- Implemented a 16-bit instruction set processor core using SystemVerilog, including a control unit, register bank, program counter, and arithmetic and logic unit.
+- Verified the processor functionality through simulation and synthesized the RTL design into a gate-level implementation.
 
 <a href="https://github.com/rosamyl/project-garbage-truck">Garbage Truck</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="20" height="20"/>
 
