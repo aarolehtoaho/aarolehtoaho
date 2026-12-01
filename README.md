@@ -5,7 +5,7 @@
 
 [![Top Langs](https://github-readme-stats-theta-silk-n09w48tgar.vercel.app/api/top-langs/?username=aarolehtoaho&layout=compact&langs_count=10&theme=prussian&hide=shaderlab,hlsl,mathematica,wolfram%20language,roff,cmake,makefile,verilog,tcl,assembly,awk,shell&exclude_repo=xr-systems-hw1,xr-systems-hw2,unity-vr-bottle-shooter,cpp-programming,tira-2025-aarolehtoaho)](https://github.com/anuraghazra/github-readme-stats)
 
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opengl/opengl-original.svg" alt="opengl" width="40" height="40"/><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/><img src="https://github.com/user-attachments/assets/2b7220af-36fb-4aec-83dc-443215e09520" alt="fastapi" width="40" height="40"/><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/>
+<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opengl/opengl-original.svg" alt="opengl" width="40" height="40"/><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/><img src="https://github.com/user-attachments/assets/2b7220af-36fb-4aec-83dc-443215e09520" alt="fastapi" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="github actions" width="40" height="40"/><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/>
 
 
 <h3 align="left">Personal Projects:</h3>
@@ -49,11 +49,11 @@
 
 - Created a VR game with grabbing and shooting mechanics, and a wild west themed environment.
 
-<a href="https://github.com/aarolehtoaho/tira-2025-aarolehtoaho">Data Structures and Algorithms</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>
+<a href="https://github.com/aarolehtoaho/tira-2025-aarolehtoaho">Data Structures and Algorithms</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="maven" width="20" height="20"/>
 
 - Implemented core data structures and algorithms in Java and applied them to different tasks.
 
-<a href="https://github.com/aarolehtoaho/programming-3">Programming 3</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>      <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="20" height="20"/>        <img src="https://cdn-icons-png.flaticon.com/512/288/288873.png" alt="http" width="20" height="20"/>
+<a href="https://github.com/aarolehtoaho/programming-3">Programming 3</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="maven" width="20" height="20"/>      <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="20" height="20"/>        <img src="https://cdn-icons-png.flaticon.com/512/288/288873.png" alt="http" width="20" height="20"/>
 
 - Implemented server-side functionality, designed database, and handled concurrency.
 
@@ -65,6 +65,12 @@
 
 - Implemented a 16-bit instruction set processor core using SystemVerilog, including a control unit, register bank, program counter, and arithmetic and logic unit.
 - Verified the processor functionality through simulation and synthesized the RTL design into a gate-level implementation.
+
+<a href="https://github.com/aarolehtoaho/software-quality-and-testing">Software Quality & Testing</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="maven" width="20" height="20"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="github actions" width="20" height="20"/>
+
+- Planned and implemented a testing process for a Java-based Yahtzee game, evaluating six software quality aspects.
+- Developed automated JUnit tests and applied JaCoCo, PIT, and SpotBugs for code coverage, mutation testing, and static analysis.
+- Identified five software defects and integrated automated quality checks into a GitHub Actions CI pipeline.
 
 <a href="https://github.com/rosamyl/project-garbage-truck">Garbage Truck</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="20" height="20"/>
 
