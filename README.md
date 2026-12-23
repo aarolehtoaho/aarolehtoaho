@@ -3,7 +3,7 @@
 
 <h3 align="left">Statistics:</h3>
 
-[![Top Langs](https://github-readme-stats-theta-silk-n09w48tgar.vercel.app/api/top-langs/?username=aarolehtoaho&layout=compact&langs_count=10&theme=prussian&hide=shaderlab,hlsl,mathematica,wolfram%20language,roff,cmake,makefile,verilog,tcl,assembly,awk,shell&exclude_repo=xr-systems-hw1,xr-systems-hw2,cpp-programming)](https://github.com/aarolehtoaho/github-readme-stats) <a href="https://github.com/aarolehtoaho/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=aarolehtoaho&theme=prussian&show_icons=true&include_all_commits=true&show=reviews" alt="GitHub stats" height="215"/></a>
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=aarolehtoaho&layout=compact&langs_count=12&theme=dark_github&hide=roff,shaderlab,verilog,cmake,tcl,wolfram%20language,hlsl,makefile,assembly&exclude_repo=cpp-programming)](https://github.com/aarolehtoaho/github-readme-stats) <a href="https://github.com/aarolehtoaho/github-readme-stats"><img src="https://github-stats-extended.vercel.app/api?username=aarolehtoaho&rank_icon=github&custom_title=GitHub%20Statistics&show_icons=true&include_all_commits=true&theme=dark_github&show=contributions,all_time_contribs&hide=prs,issues" alt="GitHub stats" height="215"/></a>
 
 [View my GitHub Copilot usage stats ↓](#github-copilot-usage)
 
