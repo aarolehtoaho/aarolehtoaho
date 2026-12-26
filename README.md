@@ -23,6 +23,13 @@ The <img src="https://img.icons8.com/?size=100&id=s6BMuiR0tvY2&format=png&color=
 - Developed a full-stack web application for stock market analysis using Python, FastAPI, JavaScript, SQLite, and Plotly.
 - Built a modular analysis pipeline with data caching, technical indicators, interactive visualization, and configurable LLM integrations supporting OpenAI, Claude, Gemini, and local Ollama models.
 
+
+<a href="https://github.com/aarolehtoaho/market-forge">MarketForge (private)</a>      <img src="https://img.icons8.com/?size=100&id=s6BMuiR0tvY2&format=png&color=000000" alt="GitHub Copilot" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="rust" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="sqlite" width="20" height="20" style="vertical-align: middle;"/>
+
+- Developed a cross-platform desktop application for stock and cryptocurrency market analysis, implementing multi-provider market data, interactive charts, technical indicators, and persistent local storage.
+- Implemented strategy research, a deterministic backtesting engine, performance analytics, and algorithmic paper / live trading both through an API.
+
+
 <a href="https://github.com/aarolehtoaho/distributed-snake-game">Distributed Snake Game</a>    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="20" height="20" style="vertical-align: middle;"/>    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="20" height="20" style="vertical-align: middle;"/>
 
 - Built a distributed system connecting an embedded device, a backend service, and a client application.
@@ -31,6 +38,13 @@ The <img src="https://img.icons8.com/?size=100&id=s6BMuiR0tvY2&format=png&color=
 
 - Built a self-hostable dashboard that collects GitHub Copilot usage through three data provider options: personal billing, organization / enterprise API, or OpenTelemetry, and visualizes it as an SVG card.
 - Deployed with Vercel and PostgreSQL, with Docker support.
+
+
+<a href="https://github.com/aarolehtoaho/crypto-arbitrage-intelligence">Crypto Arbitrage Intelligence (private)</a>      <img src="https://img.icons8.com/?size=100&id=s6BMuiR0tvY2&format=png&color=000000" alt="GitHub Copilot" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="20" height="20" style="vertical-align: middle;"/>
+
+- Developed a real-time cryptocurrency market arbitrage detection platform integrating market data from nine exchanges, with normalized order books and fee-aware cross-exchange opportunity calculations.
+- Built an asynchronous FastAPI backend with REST and authenticated WebSocket APIs, a React/TypeScript frontend, and PostgreSQL storage, with Docker-based deployment.
+
 
 <a href="https://github.com/aarolehtoaho/ascend-and-fall">2D OpenGL Platformer Project</a>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="20" height="20" style="vertical-align: middle;"/>      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opengl/opengl-original.svg" alt="opengl" width="20" height="20" style="vertical-align: middle;"/>
 
